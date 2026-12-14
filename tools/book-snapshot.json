@@ -1,0 +1,656 @@
+{
+  "checkedAt": "2026-12-09",
+  "rustVersion": "1.98.0",
+  "rustReleaseDate": "2026-08-20",
+  "edition": "2024",
+  "pages": {
+    "https://doc.rust-lang.org/book/ch01-00-getting-started.html": {
+      "chapter": "ch01",
+      "section": "1",
+      "hash": "926998ea1b748dd7",
+      "chars": 281
+    },
+    "https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html": {
+      "chapter": "ch03",
+      "section": "3.1",
+      "hash": "7828d3540cb43ba2",
+      "chars": 9259
+    },
+    "https://doc.rust-lang.org/book/ch01-02-hello-world.html": {
+      "chapter": "ch01",
+      "section": "1.2",
+      "hash": "b719daca83ff9ece",
+      "chars": 6595
+    },
+    "https://doc.rust-lang.org/book/ch01-01-installation.html": {
+      "chapter": "ch01",
+      "section": "1.1",
+      "hash": "886c9d8c053f67ed",
+      "chars": 5475
+    },
+    "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html": {
+      "chapter": "ch03",
+      "section": "3",
+      "hash": "68d2fd17a366df4f",
+      "chars": 1079
+    },
+    "https://doc.rust-lang.org/book/ch01-03-hello-cargo.html": {
+      "chapter": "ch01",
+      "section": "1.3",
+      "hash": "5231ce7d62655694",
+      "chars": 10108
+    },
+    "https://doc.rust-lang.org/book/ch03-02-data-types.html": {
+      "chapter": "ch03",
+      "section": "3.2",
+      "hash": "9eca0bc804bb6e0b",
+      "chars": 15561
+    },
+    "https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html": {
+      "chapter": "ch02",
+      "section": "2",
+      "hash": "04204e6f01f5f067",
+      "chars": 40316
+    },
+    "https://doc.rust-lang.org/book/ch03-04-comments.html": {
+      "chapter": "ch03",
+      "section": "3.4",
+      "hash": "eb07659a787dc8a0",
+      "chars": 1271
+    },
+    "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html": {
+      "chapter": "ch03",
+      "section": "3.3",
+      "hash": "179aaed8352576da",
+      "chars": 11022
+    },
+    "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html": {
+      "chapter": "ch04",
+      "section": "4",
+      "hash": "a95011abcca92bc7",
+      "chars": 396
+    },
+    "https://doc.rust-lang.org/book/ch03-05-control-flow.html": {
+      "chapter": "ch03",
+      "section": "3.5",
+      "hash": "896e9d03013751bc",
+      "chars": 16821
+    },
+    "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html": {
+      "chapter": "ch04",
+      "section": "4.2",
+      "hash": "ddeb70156e579360",
+      "chars": 12340
+    },
+    "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html": {
+      "chapter": "ch04",
+      "section": "4.1",
+      "hash": "57b2c88d71169e5d",
+      "chars": 24390
+    },
+    "https://doc.rust-lang.org/book/ch05-00-structs.html": {
+      "chapter": "ch05",
+      "section": "5",
+      "hash": "fe025695e7a145f3",
+      "chars": 837
+    },
+    "https://doc.rust-lang.org/book/ch04-03-slices.html": {
+      "chapter": "ch04",
+      "section": "4.3",
+      "hash": "c9b9c2ff34e27cd0",
+      "chars": 14505
+    },
+    "https://doc.rust-lang.org/book/ch05-01-defining-structs.html": {
+      "chapter": "ch05",
+      "section": "5.1",
+      "hash": "8e77fed87596e53a",
+      "chars": 12685
+    },
+    "https://doc.rust-lang.org/book/ch05-03-method-syntax.html": {
+      "chapter": "ch05",
+      "section": "5.3",
+      "hash": "667d8d83674bdf7d",
+      "chars": 12266
+    },
+    "https://doc.rust-lang.org/book/ch05-02-example-structs.html": {
+      "chapter": "ch05",
+      "section": "5.2",
+      "hash": "cf4fe51941a46933",
+      "chars": 11118
+    },
+    "https://doc.rust-lang.org/book/ch06-00-enums.html": {
+      "chapter": "ch06",
+      "section": "6",
+      "hash": "51f8b66ef2c13ef3",
+      "chars": 650
+    },
+    "https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html": {
+      "chapter": "ch06",
+      "section": "6.1",
+      "hash": "165c6a468da58107",
+      "chars": 16462
+    },
+    "https://doc.rust-lang.org/book/ch06-02-match.html": {
+      "chapter": "ch06",
+      "section": "6.2",
+      "hash": "3c888cd3ee653921",
+      "chars": 13279
+    },
+    "https://doc.rust-lang.org/book/ch07-01-packages-and-crates.html": {
+      "chapter": "ch07",
+      "section": "7.1",
+      "hash": "7e0c3853fdbe8e8f",
+      "chars": 3407
+    },
+    "https://doc.rust-lang.org/book/ch07-02-defining-modules-to-control-scope-and-privacy.html": {
+      "chapter": "ch07",
+      "section": "7.2",
+      "hash": "1eaef7a02508bd51",
+      "chars": 7157
+    },
+    "https://doc.rust-lang.org/book/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.html": {
+      "chapter": "ch07",
+      "section": "7.3",
+      "hash": "9bef0c945f823669",
+      "chars": 16714
+    },
+    "https://doc.rust-lang.org/book/ch07-00-managing-growing-projects-with-packages-crates-and-modules.html": {
+      "chapter": "ch07",
+      "section": "7",
+      "hash": "c19d15f269b41180",
+      "chars": 2710
+    },
+    "https://doc.rust-lang.org/book/ch06-03-if-let.html": {
+      "chapter": "ch06",
+      "section": "6.3",
+      "hash": "8a003268b5bcb44a",
+      "chars": 8894
+    },
+    "https://doc.rust-lang.org/book/ch07-04-bringing-paths-into-scope-with-the-use-keyword.html": {
+      "chapter": "ch07",
+      "section": "7.4",
+      "hash": "d5340854a8a9f521",
+      "chars": 14059
+    },
+    "https://doc.rust-lang.org/book/ch07-05-separating-modules-into-different-files.html": {
+      "chapter": "ch07",
+      "section": "7.5",
+      "hash": "d552ca108b248e7d",
+      "chars": 5313
+    },
+    "https://doc.rust-lang.org/book/ch08-00-common-collections.html": {
+      "chapter": "ch08",
+      "section": "8",
+      "hash": "52c8e10fdd55270d",
+      "chars": 1254
+    },
+    "https://doc.rust-lang.org/book/ch08-02-strings.html": {
+      "chapter": "ch08",
+      "section": "8.2",
+      "hash": "dd4e3520341c67a3",
+      "chars": 17942
+    },
+    "https://doc.rust-lang.org/book/ch08-01-vectors.html": {
+      "chapter": "ch08",
+      "section": "8.1",
+      "hash": "d9695b4c252023c2",
+      "chars": 11264
+    },
+    "https://doc.rust-lang.org/book/ch08-03-hash-maps.html": {
+      "chapter": "ch08",
+      "section": "8.3",
+      "hash": "fcb9efb450ea1af4",
+      "chars": 11360
+    },
+    "https://doc.rust-lang.org/book/ch09-00-error-handling.html": {
+      "chapter": "ch09",
+      "section": "9",
+      "hash": "b7d448a9353bbef1",
+      "chars": 1349
+    },
+    "https://doc.rust-lang.org/book/ch09-01-unrecoverable-errors-with-panic.html": {
+      "chapter": "ch09",
+      "section": "9.1",
+      "hash": "ef020e100a09d74d",
+      "chars": 7971
+    },
+    "https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html": {
+      "chapter": "ch09",
+      "section": "9.2",
+      "hash": "532a1c2e2fe20a5d",
+      "chars": 25333
+    },
+    "https://doc.rust-lang.org/book/ch10-00-generics.html": {
+      "chapter": "ch10",
+      "section": "10",
+      "hash": "eab01c64735281e6",
+      "chars": 6290
+    },
+    "https://doc.rust-lang.org/book/ch10-02-traits.html": {
+      "chapter": "ch10",
+      "section": "10.2",
+      "hash": "c2c6a427b119b4a1",
+      "chars": 20731
+    },
+    "https://doc.rust-lang.org/book/ch10-01-syntax.html": {
+      "chapter": "ch10",
+      "section": "10.1",
+      "hash": "9bc13c9162177d66",
+      "chars": 15559
+    },
+    "https://doc.rust-lang.org/book/ch11-01-writing-tests.html": {
+      "chapter": "ch11",
+      "section": "11.1",
+      "hash": "13fcf1f3d4ddf93d",
+      "chars": 32153
+    },
+    "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html": {
+      "chapter": "ch10",
+      "section": "10.3",
+      "hash": "5a3a924b755b1e16",
+      "chars": 32606
+    },
+    "https://doc.rust-lang.org/book/ch11-00-testing.html": {
+      "chapter": "ch11",
+      "section": "11",
+      "hash": "600053a6746fcf69",
+      "chars": 1936
+    },
+    "https://doc.rust-lang.org/book/ch09-03-to-panic-or-not-to-panic.html": {
+      "chapter": "ch09",
+      "section": "9.3",
+      "hash": "2d6416c16cac66cd",
+      "chars": 13419
+    },
+    "https://doc.rust-lang.org/book/ch12-00-an-io-project.html": {
+      "chapter": "ch12",
+      "section": "12",
+      "hash": "174c64f4910fdcd6",
+      "chars": 2010
+    },
+    "https://doc.rust-lang.org/book/ch11-03-test-organization.html": {
+      "chapter": "ch11",
+      "section": "11.3",
+      "hash": "241318bd11103671",
+      "chars": 13321
+    },
+    "https://doc.rust-lang.org/book/ch12-01-accepting-command-line-arguments.html": {
+      "chapter": "ch12",
+      "section": "12.1",
+      "hash": "426cf2beb301fd32",
+      "chars": 6315
+    },
+    "https://doc.rust-lang.org/book/ch11-02-running-tests.html": {
+      "chapter": "ch11",
+      "section": "11.2",
+      "hash": "49e18a1562c21b73",
+      "chars": 11380
+    },
+    "https://doc.rust-lang.org/book/ch12-02-reading-a-file.html": {
+      "chapter": "ch12",
+      "section": "12.2",
+      "hash": "996be198979cce98",
+      "chars": 2972
+    },
+    "https://doc.rust-lang.org/book/ch12-03-improving-error-handling-and-modularity.html": {
+      "chapter": "ch12",
+      "section": "12.3",
+      "hash": "2370989ece6dec46",
+      "chars": 29976
+    },
+    "https://doc.rust-lang.org/book/ch12-05-working-with-environment-variables.html": {
+      "chapter": "ch12",
+      "section": "12.5",
+      "hash": "fbe6fdb3bb0f2c16",
+      "chars": 13472
+    },
+    "https://doc.rust-lang.org/book/ch13-01-closures.html": {
+      "chapter": "ch13",
+      "section": "13.1",
+      "hash": "3c7426b169eb6211",
+      "chars": 23920
+    },
+    "https://doc.rust-lang.org/book/ch12-04-testing-the-librarys-functionality.html": {
+      "chapter": "ch12",
+      "section": "12.4",
+      "hash": "2044b33c76c892a4",
+      "chars": 11384
+    },
+    "https://doc.rust-lang.org/book/ch12-06-writing-to-stderr-instead-of-stdout.html": {
+      "chapter": "ch12",
+      "section": "12.6",
+      "hash": "745bdfef9bbab098",
+      "chars": 5005
+    },
+    "https://doc.rust-lang.org/book/ch13-00-functional-features.html": {
+      "chapter": "ch13",
+      "section": "13",
+      "hash": "de74121182fbf2ce",
+      "chars": 1207
+    },
+    "https://doc.rust-lang.org/book/ch13-03-improving-our-io-project.html": {
+      "chapter": "ch13",
+      "section": "13.3",
+      "hash": "9f5f1efe4ff8d4d2",
+      "chars": 13911
+    },
+    "https://doc.rust-lang.org/book/ch14-00-more-about-cargo.html": {
+      "chapter": "ch14",
+      "section": "14",
+      "hash": "c8aacfbb3f6c5f62",
+      "chars": 591
+    },
+    "https://doc.rust-lang.org/book/ch14-01-release-profiles.html": {
+      "chapter": "ch14",
+      "section": "14.1",
+      "hash": "eb265105229bb12b",
+      "chars": 2650
+    },
+    "https://doc.rust-lang.org/book/ch14-02-publishing-to-crates-io.html": {
+      "chapter": "ch14",
+      "section": "14.2",
+      "hash": "922c0b00841e9ce5",
+      "chars": 19812
+    },
+    "https://doc.rust-lang.org/book/ch13-02-iterators.html": {
+      "chapter": "ch13",
+      "section": "13.2",
+      "hash": "be01ef9a70cf0999",
+      "chars": 10709
+    },
+    "https://doc.rust-lang.org/book/ch13-04-performance.html": {
+      "chapter": "ch13",
+      "section": "13.4",
+      "hash": "b97555d511a1cb14",
+      "chars": 2671
+    },
+    "https://doc.rust-lang.org/book/ch14-03-cargo-workspaces.html": {
+      "chapter": "ch14",
+      "section": "14.3",
+      "hash": "df88d94cbe2f2109",
+      "chars": 10686
+    },
+    "https://doc.rust-lang.org/book/ch15-00-smart-pointers.html": {
+      "chapter": "ch15",
+      "section": "15",
+      "hash": "d50442a481713627",
+      "chars": 2612
+    },
+    "https://doc.rust-lang.org/book/ch14-04-installing-binaries.html": {
+      "chapter": "ch14",
+      "section": "14.4",
+      "hash": "c5d5507fd5000333",
+      "chars": 1828
+    },
+    "https://doc.rust-lang.org/book/ch14-05-extending-cargo.html": {
+      "chapter": "ch14",
+      "section": "14.5",
+      "hash": "3bb59e0ee87e7cac",
+      "chars": 877
+    },
+    "https://doc.rust-lang.org/book/ch15-03-drop.html": {
+      "chapter": "ch15",
+      "section": "15.3",
+      "hash": "e476c40fc7e1e4f2",
+      "chars": 8286
+    },
+    "https://doc.rust-lang.org/book/ch15-02-deref.html": {
+      "chapter": "ch15",
+      "section": "15.2",
+      "hash": "fff68b5e400efa07",
+      "chars": 13894
+    },
+    "https://doc.rust-lang.org/book/ch15-04-rc.html": {
+      "chapter": "ch15",
+      "section": "15.4",
+      "hash": "df361c246c366c7c",
+      "chars": 8916
+    },
+    "https://doc.rust-lang.org/book/ch15-01-box.html": {
+      "chapter": "ch15",
+      "section": "15.1",
+      "hash": "c367dc9e09d58d65",
+      "chars": 11449
+    },
+    "https://doc.rust-lang.org/book/ch15-06-reference-cycles.html": {
+      "chapter": "ch15",
+      "section": "15.6",
+      "hash": "677bc80fc14cc14e",
+      "chars": 17981
+    },
+    "https://doc.rust-lang.org/book/ch16-02-message-passing.html": {
+      "chapter": "ch16",
+      "section": "16.2",
+      "hash": "63e0184594e4d013",
+      "chars": 11796
+    },
+    "https://doc.rust-lang.org/book/ch15-05-interior-mutability.html": {
+      "chapter": "ch15",
+      "section": "15.5",
+      "hash": "e1fa973ea60650a0",
+      "chars": 23555
+    },
+    "https://doc.rust-lang.org/book/ch16-01-threads.html": {
+      "chapter": "ch16",
+      "section": "16.1",
+      "hash": "fa25a75c6eb210f0",
+      "chars": 13322
+    },
+    "https://doc.rust-lang.org/book/ch16-00-concurrency.html": {
+      "chapter": "ch16",
+      "section": "16",
+      "hash": "05b6aa60102e70b0",
+      "chars": 2944
+    },
+    "https://doc.rust-lang.org/book/ch16-03-shared-state.html": {
+      "chapter": "ch16",
+      "section": "16.3",
+      "hash": "b2c69ff1e84a5093",
+      "chars": 13760
+    },
+    "https://doc.rust-lang.org/book/ch16-04-extensible-concurrency-sync-and-send.html": {
+      "chapter": "ch16",
+      "section": "16.4",
+      "hash": "2717cd6452020adb",
+      "chars": 4393
+    },
+    "https://doc.rust-lang.org/book/ch17-03-more-futures.html": {
+      "chapter": "ch17",
+      "section": "17.3",
+      "hash": "bf162454c741731d",
+      "chars": 12437
+    },
+    "https://doc.rust-lang.org/book/ch17-01-futures-and-syntax.html": {
+      "chapter": "ch17",
+      "section": "17.1",
+      "hash": "60031608b997db8e",
+      "chars": 19674
+    },
+    "https://doc.rust-lang.org/book/ch17-04-streams.html": {
+      "chapter": "ch17",
+      "section": "17.4",
+      "hash": "8b0f56753f67c7e6",
+      "chars": 4875
+    },
+    "https://doc.rust-lang.org/book/ch17-02-concurrency-with-async.html": {
+      "chapter": "ch17",
+      "section": "17.2",
+      "hash": "c7e50daa1c9e9c19",
+      "chars": 19802
+    },
+    "https://doc.rust-lang.org/book/ch18-00-oop.html": {
+      "chapter": "ch18",
+      "section": "18",
+      "hash": "fa946b597ebb05f6",
+      "chars": 873
+    },
+    "https://doc.rust-lang.org/book/ch17-00-async-await.html": {
+      "chapter": "ch17",
+      "section": "17",
+      "hash": "4b6707eaf778c52c",
+      "chars": 8459
+    },
+    "https://doc.rust-lang.org/book/ch17-05-traits-for-async.html": {
+      "chapter": "ch17",
+      "section": "17.5",
+      "hash": "7bb282984a1613e3",
+      "chars": 23667
+    },
+    "https://doc.rust-lang.org/book/ch18-01-what-is-oo.html": {
+      "chapter": "ch18",
+      "section": "18.1",
+      "hash": "dd911986fa1ec466",
+      "chars": 8280
+    },
+    "https://doc.rust-lang.org/book/ch17-06-futures-tasks-threads.html": {
+      "chapter": "ch17",
+      "section": "17.6",
+      "hash": "3863b53409cd5882",
+      "chars": 5646
+    },
+    "https://doc.rust-lang.org/book/ch18-02-trait-objects.html": {
+      "chapter": "ch18",
+      "section": "18.2",
+      "hash": "831583473c7c620d",
+      "chars": 13241
+    },
+    "https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html": {
+      "chapter": "ch19",
+      "section": "19.3",
+      "hash": "db37c885c0481ccb",
+      "chars": 27204
+    },
+    "https://doc.rust-lang.org/book/ch19-00-patterns.html": {
+      "chapter": "ch19",
+      "section": "19",
+      "hash": "0c3511af5cf640cd",
+      "chars": 1401
+    },
+    "https://doc.rust-lang.org/book/ch18-03-oo-design-patterns.html": {
+      "chapter": "ch18",
+      "section": "18.3",
+      "hash": "61ba6fe92a7a6e1c",
+      "chars": 31137
+    },
+    "https://doc.rust-lang.org/book/ch19-01-all-the-places-for-patterns.html": {
+      "chapter": "ch19",
+      "section": "19.1",
+      "hash": "b474bcd411bb9ddb",
+      "chars": 10719
+    },
+    "https://doc.rust-lang.org/book/ch19-02-refutability.html": {
+      "chapter": "ch19",
+      "section": "19.2",
+      "hash": "3e43b21af0a347c9",
+      "chars": 5161
+    },
+    "https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html": {
+      "chapter": "ch20",
+      "section": "20.1",
+      "hash": "e105e3b470ac9d59",
+      "chars": 29894
+    },
+    "https://doc.rust-lang.org/book/ch20-03-advanced-types.html": {
+      "chapter": "ch20",
+      "section": "20.3",
+      "hash": "09920c2c23e8e3ec",
+      "chars": 13680
+    },
+    "https://doc.rust-lang.org/book/ch20-02-advanced-traits.html": {
+      "chapter": "ch20",
+      "section": "20.2",
+      "hash": "2ea845bfaeb29ed3",
+      "chars": 24359
+    },
+    "https://doc.rust-lang.org/book/ch20-04-advanced-functions-and-closures.html": {
+      "chapter": "ch20",
+      "section": "20.4",
+      "hash": "38291ee541a83fd1",
+      "chars": 8709
+    },
+    "https://doc.rust-lang.org/book/ch20-05-macros.html": {
+      "chapter": "ch20",
+      "section": "20.5",
+      "hash": "8d5bc590cca782e8",
+      "chars": 23563
+    },
+    "https://doc.rust-lang.org/book/ch21-00-final-project-a-web-server.html": {
+      "chapter": "ch21",
+      "section": "21",
+      "hash": "a8277e5c3c6424bc",
+      "chars": 1819
+    },
+    "https://doc.rust-lang.org/book/ch21-02-multithreaded.html": {
+      "chapter": "ch21",
+      "section": "21.2",
+      "hash": "32fbeea2fe096573",
+      "chars": 41939
+    },
+    "https://doc.rust-lang.org/book/ch21-01-single-threaded.html": {
+      "chapter": "ch21",
+      "section": "21.1",
+      "hash": "7ea81eb372a55dab",
+      "chars": 24379
+    },
+    "https://doc.rust-lang.org/book/appendix-01-keywords.html": {
+      "chapter": "appendix",
+      "section": "22.1",
+      "hash": "61de8de75f3375ee",
+      "chars": 4486
+    },
+    "https://doc.rust-lang.org/book/appendix-02-operators.html": {
+      "chapter": "appendix",
+      "section": "22.2",
+      "hash": "21d33f2bc8e645a5",
+      "chars": 7939
+    },
+    "https://doc.rust-lang.org/book/ch21-03-graceful-shutdown-and-cleanup.html": {
+      "chapter": "ch21",
+      "section": "21.3",
+      "hash": "b5b24d5d6d525c48",
+      "chars": 18408
+    },
+    "https://doc.rust-lang.org/book/appendix-00.html": {
+      "chapter": "appendix",
+      "section": "22",
+      "hash": "d4a0b5f7558c27f6",
+      "chars": 100
+    },
+    "https://doc.rust-lang.org/book/appendix-06-translation.html": {
+      "chapter": "appendix",
+      "section": "22.6",
+      "hash": "8639c577d3d163d0",
+      "chars": 481
+    },
+    "https://doc.rust-lang.org/book/appendix-03-derivable-traits.html": {
+      "chapter": "appendix",
+      "section": "22.3",
+      "hash": "da9993050177a2ba",
+      "chars": 8800
+    },
+    "https://doc.rust-lang.org/book/appendix-07-nightly-rust.html": {
+      "chapter": "appendix",
+      "section": "22.7",
+      "hash": "45bb13eae1f0525b",
+      "chars": 8305
+    },
+    "https://doc.rust-lang.org/book/appendix-04-useful-development-tools.html": {
+      "chapter": "appendix",
+      "section": "22.4",
+      "hash": "59d582f5f835ad02",
+      "chars": 4414
+    },
+    "https://doc.rust-lang.org/book/appendix-05-editions.html": {
+      "chapter": "appendix",
+      "section": "22.5",
+      "hash": "e71ea20fbf6b3314",
+      "chars": 2943
+    },
+    "https://doc.rust-lang.org/book/ch20-00-advanced-features.html": {
+      "chapter": "ch20",
+      "section": "20",
+      "hash": "83476521ef5a8afb",
+      "chars": 1143
+    }
+  }
+}
